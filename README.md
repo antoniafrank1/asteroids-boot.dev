@@ -26,7 +26,7 @@ This project was built as part of the backend development curriculum on [Boot.de
 1. Clone this repository:
 ```bash
 git clone https://github.com/antoniafrank1/asteroids-boot.dev.git
-cd <your-repo-name>
+cd asteroids-boot.dev
 ```
 
 2. Install dependencies:
